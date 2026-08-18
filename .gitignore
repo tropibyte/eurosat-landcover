@@ -1,0 +1,19 @@
+# Dataset — never committed. See README for access instructions.
+data/
+*.zip
+
+# Environment
+.venv/
+__pycache__/
+*.py[cod]
+
+# Model artifacts
+checkpoints/
+*.pt
+*.pth
+
+# Notebook cruft
+.ipynb_checkpoints/
+
+# Defense brief — internal, not for submission
+defense_brief.md

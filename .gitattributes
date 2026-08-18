@@ -1,0 +1,14 @@
+# Normalize text files in the repository, but never touch binaries.
+* text=auto
+
+# Binary assets: no line-ending conversion, ever.
+*.pdf   binary
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.pt    binary
+*.pth   binary
+*.zip   binary
+
+# Notebooks are JSON; keep them diffable but do not mangle on checkout.
+*.ipynb -text
